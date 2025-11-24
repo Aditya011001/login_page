@@ -1,0 +1,213 @@
+/* style.css – Clean White & Green (#0dba4b) Theme */
+/* Works perfectly with Bootstrap 5 – One file for Login, Register & Profile */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fff9;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #2d3748;
+}
+
+/* Primary Green Color */
+:root {
+    --green-primary: #0dba4b;
+    --green-dark: #0a8c38;
+    --green-light: #e6f7ed;
+    --green-hover: #0aa43f;
+    --gray-light: #f7fafc;
+    --gray-border: #e2e8f0;
+    --text-dark: #2d3748;
+    --text-muted: #718096;
+}
+
+/* Card Styling */
+.card {
+    border: none !important;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 30px rgba(13, 186, 75, 0.12);
+    background: white;
+    overflow: hidden;
+    max-width: 420px;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background-color: var(--green-primary) !important;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    border: none !important;
+}
+
+.card-header h2 {
+    font-weight: 700;
+    font-size: 1.9rem;
+    margin-bottom: 8px;
+}
+
+.card-header small {
+    opacity: 0.95;
+    font-size: 1rem;
+}
+
+/* Form Controls */
+.form-control {
+    border-radius: 12px !important;
+    padding: 14px 18px !important;
+    font-size: 1rem;
+    border: 2px solid var(--gray-border);
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+}
+
+.form-control:focus {
+    border-color: var(--green-primary) !important;
+    box-shadow: 0 0 0 0.2rem rgba(13, 186, 75, 0.2) !important;
+    outline: none;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 12px !important;
+    padding: 14px 20px !important;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--green-primary) !important;
+    border: none !important;
+    color: white;
+    box-shadow: 0 6px 15px rgba(13, 186, 75, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: var(--green-dark) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(13, 186, 75, 0.4);
+}
+
+.btn-success {
+    background-color: var(--green-primary) !important;
+    border: none !important;
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: var(--green-dark) !important;
+}
+
+.btn-secondary {
+    background-color: #e2e8f0 !important;
+    border: none !important;
+    color: #4a5568 !important;
+}
+
+.btn-secondary:hover {
+    background-color: #cbd5e0 !important;
+}
+
+/* Message Alerts */
+#message .alert {
+    border-radius: 12px;
+    padding: 16px;
+    margin-top: 16px;
+    font-weight: 500;
+    text-align: center;
+    border: none;
+}
+
+.alert-success {
+    background-color: var(--green-light);
+    color: var(--green-dark);
+    border-left: 5px solid var(--green-primary);
+}
+
+.alert-danger {
+    background-color: #fff5f5;
+    color: #c53030;
+    border-left: 5px solid #f56565;
+}
+
+/* Links */
+a {
+    color: var(--green-primary);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--green-dark);
+    text-decoration: underline;
+}
+
+/* Navbar for Profile Page */
+.navbar {
+    background: white;
+    box-shadow: 0 4px 20px rgba(13, 186, 75, 0.1);
+    padding: 1rem 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-bottom: 3px solid var(--green-primary);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--green-primary) !important;
+}
+
+/* Profile Page Specific */
+.profile-container {
+    max-width: 600px;
+    margin-top: 80px;
+}
+
+.profile-card .card-header {
+    background-color: var(--green-primary) !important;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .card {
+        margin: 10px;
+        border-radius: 14px !important;
+    }
+    .card-header {
+        padding: 1.8rem 1rem;
+    }
+    .card-header h2 {
+        font-size: 1.7rem;
+    }
+    body {
+        padding: 10px;
+    }
+}
+
+/* Different background tint per page (optional subtle difference) */
+body.login-page    { background-color: #f8fff9; }
+body.register-page { background-color: #f0fdf4; }
+body.profile-page  { background-color: #f0fdfa; }

@@ -1,0 +1,10 @@
+/vendor/
+node_modules/
+.env
+*.log
+/sessions.json
+/uploads/
+/tmp/
+/.DS_Store
+.idea/
+.vscode/
